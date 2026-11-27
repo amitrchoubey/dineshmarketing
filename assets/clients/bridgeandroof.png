@@ -1,0 +1,237 @@
+<!doctype html>
+        <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> | Official Website of Bridge and Roof Company (India) Limited</title>
+  <meta name="description"
+    content="Bridge And Roof Co. (India) Ltd. | Official Website of Bridge and Roof Company (India) Limited">
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="/assets/images/favicon.png">
+  <link rel="stylesheet" href="/assets/libraries/owl/css/owl.carousel.min.css">
+  <link rel="stylesheet" href="/assets/libraries/owl/css/owl.theme.default.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+
+  <link rel="stylesheet" async href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/animate.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+ <script type="text/javascript" src="/datatable/jquery.dataTables.min.js"></script>
+<script>
+    $(document).ready(function () {
+        $(".datetimepicker").datepicker({
+            dateFormat: "dd/mm/yy",
+            changeMonth: true,
+            changeYear: true,
+            yearRange: "1947:2075"
+        });
+    });
+</script>
+<script type="text/javascript">
+var sc_project=13185744; 
+var sc_invisible=0; 
+var sc_security="a701ed03"; 
+var scJsHost = "https://";
+document.write("<sc"+"ript type='text/javascript' src='" +
+scJsHost+
+"statcounter.com/counter/counter.js'></"+"script>");
+</script>
+
+
+
+<!--ptpl-->              
+        </head>
+        <body>
+
+            
+<header>
+<div class="top-bar">
+<div class="container-fluid">
+<div class="row justify-content-end">
+<div class="col-xl-6 col-lg-6 col-md-7 col-sm-12 pe-0">
+<div class="d-flex justify-content-end align-items-center top-bar-row position-relative">
+<div>
+<ul class="nav d-flex justify-content-end align-items-center">
+	<li class="nav-item links-icon"><a class="fw-semibold text-green pe-3" href="#mainContent" title="Skip to main content"><i class="fa fa-share-square me-1" aria-hidden="true"></i> </a></li>
+	<li class="nav-item links-icon"><a class="fw-semibold text-green pe-3" href="/site_map" title="Sitemap"><i class="fa fa-sitemap me-1" aria-hidden="true"></i> </a></li>
+	<li class="nav-item links-icon"><a class="fw-semibold text-green pe-3" href="/screen_reader" title="Screen Reader"><i class="fa fa-volume-up me-1" aria-hidden="true"></i> </a></li>
+	<li class="nav-item links-icon"><a class="fw-semibold text-green pe-3" onclick="LangChange('En')" title="Language"> <i class="fa-solid fa-language me-1"></i>English </a></li>
+</ul>
+</div>
+
+<div class="mx-2 border-start border-end px-3"><a class="fw-semibold text-green" href="/tenders" title="Tenders"><i class="fa fa-folder-open me-1"></i>निविदाएं </a></div>
+
+<div class="links-icon">
+<ul class="nav d-flex justify-content-end align-items-center">
+	<li><a href="javascript:void(0);" id="decreasetext" title="Decrease font size" type="button"><i class="fa fa-font"></i>-</a></li>
+	<li><a href="javascript:void(0);" id="resettext" title="Reset font size" type="button"><i class="fa fa-font"></i></a></li>
+	<li><a href="javascript:void(0);" id="increasetext" title="Increase font size" type="button"><i class="fa fa-font"></i>+</a></li>
+	<li class="nav-item links-icon dropdown"><button aria-expanded="false" aria-label="Color Theme" class="btn btn-link mb-0 px-2 lh-1" data-bs-display="static" data-bs-toggle="dropdown" id="bd-theme" type="button"><svg class="bi bi-circle-half theme-icon-active fill-mode fa-fw" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M8 15A7 7 0 1 0 8 1v14zm0 1A8 8 0 1 1 8 0a8 8 0 0 1 0 16z"></path><use href="#"></use></svg></button>
+	<ul aria-labelledby="bd-theme" class="dropdown-menu min-w-auto dropdown-menu-end">
+		<li class="mb-1"><button class="dropdown-item d-flex align-items-center active" data-bs-theme-value="light" type="button"><svg class="bi bi-brightness-high-fill fa-fw mode-switch me-1" fill="currentColor" height="16" viewbox="0 0 16 16" width="16"> <path d="M12 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z"></path> <use href="#"></use> </svg>Light</button></li>
+		<li class="mb-1"><button class="dropdown-item d-flex align-items-center" data-bs-theme-value="dark" type="button"><svg class="bi bi-moon-stars-fill fa-fw mode-switch me-1" fill="currentColor" height="16" viewbox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg"> <path d="M6 .278a.768.768 0 0 1 .08.858 7.208 7.208 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277.527 0 1.04-.055 1.533-.16a.787.787 0 0 1 .81.316.733.733 0 0 1-.031.893A8.349 8.349 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.752.752 0 0 1 6 .278z"></path> <path d="M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.734 1.734 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.734 1.734 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.734 1.734 0 0 0 1.097-1.097l.387-1.162zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.156 1.156 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.156 1.156 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732L13.863.1z"> </path> <use href="#"></use> </svg>Dark</button></li>
+		<li><button class="dropdown-item d-flex align-items-center" data-bs-theme-value="auto" type="button"><svg class="bi bi-circle-half fa-fw mode-switch me-1" fill="currentColor" height="16" viewbox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M8 15A7 7 0 1 0 8 1v14zm0 1A8 8 0 1 1 8 0a8 8 0 0 1 0 16z"></path> <use href="#"></use></svg>Auto</button></li>
+	</ul>
+	</li>
+	<li class="nav-item links-icon dropdown"><a aria-expanded="false" data-bs-display="static" data-bs-toggle="dropdown" href="" id="searchbtn" title="search button" type="button"> <i class="fa-solid fa-magnifying-glass"></i> </a>
+	<ul aria-labelledby="searchbtn" class="dropdown-menu min-w-auto dropdown-menu-end search-dropdown">
+		<li class="mb-1">
+		<form action="" class="d-flex menu-search-form"><input aria-label="searchbtn" id="txtDesktop" placeholder="Search..." type="text" /><button aria-label="Search Button" class="search-submit" onclick="Searching()" type="button"><i class="fa-solid fa-magnifying-glass"></i></button></form>
+		</li>
+	</ul>
+	</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header-middle">
+<div class="container-fluid">
+<div class="row justify-content-between">
+<div class="col-xl-6 col-lg-6">
+<div class="d-flex main-header h-100 align-items-center">
+<div class="mainLogo d-flex align-items-center">
+<div class="logoImg"><a class="stretched-link" href="/Index" title="Logo of Bridge And Roof Company (India) Limited"><img alt="Bnr logo" src="/assets/images/BnR_logo_png.png" /></a></div>
+
+<div class="logoMiddle">&nbsp;</div>
+
+<div class="logoText">
+<div class="logoTitleTop"><a class="stretched-link" href="/Index" title="ब्रिज एण्ड रूफ कम्पनी (इंडिया) लिमिटेड"><span class="logoTitleHi">ब्रिज एण्ड रूफ कम्पनी (इंडिया) लिमिटेड</span> <span class="logoTitle">Bridge And Roof Company (India) Limited</span> </a></div>
+
+<div class="logoBottomTxt"><a class="stretched-link" href="/Index" title="भारत सरकार का एक उद्यम A Government of India Enterprise"><span class="logoSmText ps-1">(भारत सरकार का एक उद्यम / A Government of India Enterprise)</span> </a></div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-xl-6 col-lg-6 text-end pe-0">
+<div class="ps-3">
+<div class="middle-nav-top d-md-flex d-lg-flex d-block justify-content-end align-items-center">
+<div class="img-year-of-excellence d-md-flex d-lg-flex d-flex justify-content-end align-items-center text-center">
+<div class="year-of-excellence"><img alt="" src="/Upload/MediaGallery/Image/sa/81017-2026-Oct-26-10-45-24.gif" /></div>
+</div>
+</div>
+
+<nav class="navbar navbar-expand-lg navbar-dark justify-content-start  nav-curve position-relative">
+<div class="navmenu-bar"><a class="navbar-brand d-sm-block d-md-none d-lg-none" href="#">Menu</a><button aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navbarNavDropdown" data-bs-toggle="collapse" type="button"><span class="navbar-toggler-icon"></span></button>
+
+<div class="collapse navbar-collapse" id="navbarNavDropdown">
+<ul class="navbar-nav"><li class="nav-item dropdown">    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false"> हमारे बारे में </a> <ul class="dropdown-menu">           <li><a class="dropdown-item" href="/overview" target="_self">अवलोकन</a>   <li class="dropend">       <a class="dropdown-item dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="true" aria-expanded="false">               हमारे अध्यक्ष </a> <ul class="dropdown-menu"><li><a class="dropdown-item" href="/chairman" target="_self" >सीएमडी का डेस्क</a></ul></li>   <li class="dropend">       <a class="dropdown-item dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="true" aria-expanded="false">               प्रसिद्धि की दीवार </a> <ul class="dropdown-menu"><li><a class="dropdown-item" href="/MD_CMD" target="_self" >एमडी और सीएमडी</a><li><a class="dropdown-item" href="/D_F" target="_self" >निर्देशक (वित्त)</a><li><a class="dropdown-item" href="/D_PM" target="_self" >निदेशक (परियोजना प्रबंधन)</a></ul></li>           <li><a class="dropdown-item" href="/board_of_directors" target="_self">निदेशक मंडल</a>           <li><a class="dropdown-item" href="http://14.142.10.68:8080/Digitization_board_records/index.html" target="_self">बोर्ड का डिजिटाइजेशन</a>           <li><a class="dropdown-item" href="/senior_management" target="_self">वरिष्ठ प्रबंधन</a>           <li><a class="dropdown-item" href="https://bridgeroof.co.in/Upload/MediaGallery/PDF/sa/17528-2026-Oct-27-15-3-38.pdf" target="_blank">संगठन संरचना</a>           <li><a class="dropdown-item" href="/CSR" target="_self">सीएसआर और बी एंड आर</a>           <li><a class="dropdown-item" href="/contact_us" target="_self">हमारी उपस्थिति</a>           <li><a class="dropdown-item" href="/MoU_with_MHI" target="_self">एमएचआई . के साथ समझौता ज्ञापन</a></ul></li><li class="nav-item dropdown">    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false"> संचालन </a> <ul class="dropdown-menu">   <li class="dropend">       <a class="dropdown-item dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="true" aria-expanded="false">               व्यापार का संचालन </a> <ul class="dropdown-menu"><li><a class="dropdown-item" href="/Design-Engineering" target="_self" >डिज़ाइन</a><li><a class="dropdown-item" href="/Project-Management-Consultant" target="_self" >पीएमसी</a><li><a class="dropdown-item" href="/InfrastructureDevelopment" target="_self" >परियोजना प्रबंधन सलाहकार </a><li><a class="dropdown-item" href="/EPC-Solutions" target="_self" >ईपीसी  समाधान </a><li><a class="dropdown-item" href="/Industrial-Structure" target="_self" >औद्योगिक संरचना </a><li><a class="dropdown-item" href="/ITInstrumentationAutomation" target="_self" >इलेक्ट्रिकल और इंस्ट्रूमेंटेशन </a><li><a class="dropdown-item" href="/Manufacturing" target="_self" >उत्पादन </a></ul></li>   <li class="dropend">       <a class="dropdown-item dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="true" aria-expanded="false">               प्रमुख परियोजना </a> <ul class="dropdown-menu"><li><a class="dropdown-item" href="/present_activity" target="_self" >जारी प्रोजेक्ट</a><li><a class="dropdown-item" href="/executed_activity" target="_self" >पूर्ण प्रोजेक्ट</a></ul></li>           <li><a class="dropdown-item" href="/overseas_projects" target="_self">विदेशी परियोजनाएं</a>           <li><a class="dropdown-item" href="/clients" target="_self">प्रमुख ग्राहक</a>           <li><a class="dropdown-item" href="https://dpms.bridgeroof.in/login.php" target="_blank">परियोजना प्रबंधन</a>           <li><a class="dropdown-item" href="/appreciation" target="_self">सराहना</a>   <li class="dropend">       <a class="dropdown-item dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="true" aria-expanded="false">               व्यापारिक वातावरण </a> <ul class="dropdown-menu"><li><a class="dropdown-item" href="/ISO_certification" target="_self" >आईएसओ</a><li><a class="dropdown-item" href="/HSE_Plan" target="_self" >एचएसई</a><li><a class="dropdown-item" href="/Quality_Policy" target="_self" >गुणवत्ता</a></ul></li>           <li><a class="dropdown-item" href="/research_n_development" target="_self">अनुसंधान एवं विकास</a></ul></li><li class="nav-item dropdown">    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false"> मीडिया </a> <ul class="dropdown-menu">           <li><a class="dropdown-item" href="https://bridgeroof.co.in/Upload/MediaGallery/PDF/Gallery/63784-2026-May-26-17-27-41.pdf" target="_blank">कंपनी प्रोफाइल</a>           <li><a class="dropdown-item" href="/press_release" target="_self">प्रेस विज्ञप्ति</a>           <li><a class="dropdown-item" href="/photo_gallery" target="_self">चित्र प्रदर्शनी</a>           <li><a class="dropdown-item" href="https://bridgeroof.co.in/Upload/MediaGallery/Video/Gallery/95236-2026-Oct-26-15-43-21.mp4" target="_blank">कॉर्पोरेट वीडियो</a></ul></li><li class="nav-item dropdown">    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false"> प्रदर्शन </a> <ul class="dropdown-menu">   <li class="dropend">       <a class="dropdown-item dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="true" aria-expanded="false">               वित्तीय जानकारी </a> <ul class="dropdown-menu"><li><a class="dropdown-item" href="/annual_report" target="_self" >वार्षिक विवरण</a><li><a class="dropdown-item" href="/balance_sheet" target="_self" >बैलेंस शीट</a><li><a class="dropdown-item" href="/director's_report" target="_self" >निदेशक की रिपोर्ट</a></ul></li>           <li><a class="dropdown-item" href="/highlights" target="_self">हाइलाइट</a></ul></li><li class="nav-item dropdown">    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false"> पारदर्शिता </a> <ul class="dropdown-menu">   <li class="dropend">       <a class="dropdown-item dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="true" aria-expanded="false">               जागरूकता </a> <ul class="dropdown-menu"><li><a class="dropdown-item" href="/CVO_profile" target="_self" >सीवीओ का डेस्क</a><li><a class="dropdown-item" href="/Vigilance_Functioning" target="_self" >सतर्कता कार्यप्रणाली</a><li><a class="dropdown-item" href="/Vigilance_Circular" target="_self" >परिपत्र</a></ul></li>           <li><a class="dropdown-item" href="/public_grievance" target="_self">जन शिकायतें</a>           <li><a class="dropdown-item" href="/rti" target="_self">सूचना का अधिकार</a>           <li><a class="dropdown-item" href="/Upload/MediaGallery/PDF/Gallery/53748-2026-Jul-22-17-58-9.pdf" target="_blank">सीडीए नियम</a>           <li><a class="dropdown-item" href="/assets/documents/Transparency/code_conduct_board.PDF" target="_blank">बोर्ड के सदस्यों </a>           <li><a class="dropdown-item" href="/sip" target="_self">वफ़ादारी समझौता</a>           <li><a class="dropdown-item" href="/corporate_governance" target="_self">निगम से संबंधित शासन प्रणाली</a>           <li><a class="dropdown-item" href="/Upload/MediaGallery/PDF/sa/57745-2026-Jul-22-17-58-45.pdf" target="_blank">धोखाधड़ी निवारण नीति</a>           <li><a class="dropdown-item" href="/Upload/MediaGallery/PDF/sa/21332-2025-Apr-03-12-5-48.pdf" target="_blank">व्हिसल ब्लोअर नीति</a>           <li><a class="dropdown-item" href="/assets/documents/Transparency/moa-aoa-bnr-040316_1.pdf" target="_blank">मेमोरेंडम एंड आर्टिकल ऑफ एसोसिएशन</a>           <li><a class="dropdown-item" href="https://bridgeroof.co.in/Upload/MediaGallery/PDF/sa/88334-2026-Feb-13-14-30-51.pdf" target="_blank">कर्मचारियों की आवधिक समीक्षा</a>           <li><a class="dropdown-item" href="/ICC" target="_self">आइ सी सी </a>   <li class="dropend">       <a class="dropdown-item dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="true" aria-expanded="false">               शेयरधारकों की जानकारी </a> <ul class="dropdown-menu"><li><a class="dropdown-item" href="/unpaid_and _unclaimed_dividend" target="_self" >अवैतनिक और लावारिस लाभांश</a></ul></li></ul></li><li class="nav-item dropdown">    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false"> मानव संसाधन </a> <ul class="dropdown-menu">           <li><a class="dropdown-item" href="/HR_front" target="_self">एचआर फ्रंट</a>   <li class="dropend">       <a class="dropdown-item dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="true" aria-expanded="false">               आजीविका </a> <ul class="dropdown-menu"><li><a class="dropdown-item" href="/CAREER_NEW_2026" target="_self" >बी एंड आर  में करियर</a><li><a class="dropdown-item" href="/#" target="_self" >परिणाम</a><li><a class="dropdown-item" href="/#" target="_self" >चुने हुए उम्मीदवार</a><li><a class="dropdown-item" href="/#" target="_self" >नियुक्त उम्मीदवार</a></ul></li>           <li><a class="dropdown-item" href="/Hr_training" target="_self">प्रशिक्षण</a>           <li><a class="dropdown-item" href="https://eis.bridgeroof.in/" target="_blank">कर्मचारी कोना</a>           <li><a class="dropdown-item" href="/welfare" target="_self">कल्याण</a>           <li><a class="dropdown-item" href="/Rajbhasha" target="_self">राजभाषा</a>           <li><a class="dropdown-item" href="/ex_employee" target="_self">पूर्व कर्मचारी</a></ul></li>
+</ul>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+
+            <section class="thank-you-section">
+    <div class="thank-content">
+        <h1>Page Not Found</h1>
+    </div>
+    
+</section>
+
+
+
+            
+<footer class="footer">
+<div class="container-fluid">
+<div class="row copyright-row">
+<div class="col-lg-3 col-md-3 col-sm-12 col-xs-12">
+<div class="footer-widget contact-widget">
+<div class="footer-logo"><img alt="" class="img-fluid mb-2" src="/assets/images/BnR_logo_png.png" /></div>
+
+<div class="footer-brand text-center">
+<h4>ब्रिज एण्ड रूफ कम्पनी (इंडिया) लिमिटेड</h4>
+
+<h5>(भारत सरकार का एक उद्यम)</h5>
+
+<p class="mb-0">भारी उद्योग मंत्रालय के अधीन</p>
+</div>
+</div>
+</div>
+
+<div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+<p class="mb-2 text-center">कॉर्पोरेट कार्यालय: कंकड़िया सेंटर, पांचवीं मंजिल, 2/1 रसल स्ट्रीट, कोलकाता-700071, पश्चिम बंगाल, इंडिया <span class="mb-3 d-block fs-5"> <span style="font-size:14px;">सीआईएन: U27310WB1920GOI003601</span> </span></p>
+
+<ul class="center-list-menu">
+	<li><a class="link-light" href="/Index?Lang=hi" title=" footer link">होम</a></li>
+	<li><a class="link-light" href="/tenders" title=" footer link">निविदा</a></li>
+	<li><a class="link-light" href="/site_map" title=" footer link">साइट मैप</a></li>
+	<li><a class="link-light" href="http://14.142.10.68:8080/Employee_corner/index.html" title=" footer link">कर्मचारी का कोना</a></li>
+	<li><a class="link-light" href="/contact_us" title=" footer link">संपर्क</a></li>
+	<li><a class="link-light" href="/feedbacks/feedback" title=" footer link">प्रतिक्रिया</a></li>
+</ul>
+
+<p class="mb-2 text-center">ब्रिज एण्ड रूफ कम्पनी (इंडिया) लिमिटेड की आधिकारिक वेबसाइट <span class="ms-3"> सूचना प्रौद्योगिकी विभाग द्वारा विकसित</span></p>
+</div>
+
+<div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 text-center">
+<div class="links-icon d-flex social-media-footer mb-3 mx-auto justify-content-end"><a aria-label="twitter" href="https://x.com/bridgenroof" target="_blank"><i class="bi bi-twitter-x lh-1"></i></a> <a aria-label="Facebook" href="https://www.facebook.com/bandr1920" target="_blank"> <i class="fa-brands fa-facebook-f"></i></a> <a aria-label="instagram" href="#"> <i class="fa-brands fa-instagram"></i> </a><a aria-label="youtube" href="https://www.youtube.com/channel/UCOy-u06UswnVw2yBe6BuvKw" target="_blank"> <i class="fa-brands fa-youtube"></i></a> <a aria-label="linkedin" href="https://www.linkedin.com/in/bridge-and-roof-co-india-ltd-834872349" target="_blank"> <i class="fa-brands fa-linkedin"></i> </a></div>
+
+<p class="mb-0 text-end"><br />
+<span><strong>अंतिम अपडेट: </strong><span class="lastUpdate">21/05/2024 13:06</span> </span><br />
+<span><span style="font-size:12px;"><strong>Visitor Counter : </strong><img alt="Visitor Counter" src="https://c.statcounter.com/13185744/0/a701ed03/0/" /></span> </span><br />
+कॉपीराइट &copy; 2024 | सर्वाधिकार सुरक्षित</p>
+</div>
+</div>
+
+<div class="row">
+<div class="col-lg-12">
+<hr class="mt-2" />
+<div class="position-relative govt-slider-block">
+<div class="govt-link-slider d-flex owl-carousel owl-theme" id="govt-link-sl">
+<div class="govt-links"><a href="https://heavyindustries.gov.in/" target="_blank" title="heavy-industry"><img alt="heavy-industry" src="/assets/images/govt-logos/1.png" /> </a></div>
+
+<div class="govt-links"><a href="https://cvc.gov.in/" target="_blank" title="cvc"><img alt="cvc" src="/assets/images/govt-logos/2.png" /> </a></div>
+
+<div class="govt-links"><a href="https://dpe.gov.in/" target="_blank" title="dpe"><img alt="dpe" src="/assets/images/govt-logos/3.png" /> </a></div>
+
+<div class="govt-links"><a href="https://samanvay.cpse.in/" target="_blank" title="samanvay"><img alt="samanvay" src="/assets/images/govt-logos/4.png" /> </a></div>
+
+<div class="govt-links"><a href="https://www.india.gov.in/" target="_blank" title="india-gov"><img alt="india-gov" src="/assets/images/govt-logos/5.png" /> </a></div>
+
+<div class="govt-links"><a href="https://www.nvsp.in/" target="_blank" title="nvsp"><img alt="nvsp" src="/assets/images/govt-logos/6.png" /> </a></div>
+
+<div class="govt-links"><a href="https://rti.gov.in/" target="_blank" title="rti"><img alt="rti" src="/assets/images/govt-logos/7.png" /> </a></div>
+
+<div class="govt-links"><a href="https://www.msmemart.com/" target="_blank" title="msmewmart"><img alt="msmewmart" src="/assets/images/govt-logos/8.png" /> </a></div>
+</div>
+<button class="abs-btn abs-btn-pre d-flex justify-content-center align-items-center" id="govt-link-sl-pre" title="Click to Previous Link"><i class="fa-solid fa-arrow-left"></i></button><button class="abs-btn abs-btn-next d-flex justify-content-center align-items-center" id="govt-link-sl-next" title="Click to Next Link"><i class="fa-solid fa-arrow-right"></i></button></div>
+</div>
+</div>
+</div>
+</footer>
+
+            <script src="/assets/libraries/bootstrap-5.3.2/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/script.js"></script>
+<script src="/assets/libraries/owl/js/owl.carousel.min.js"></script>
+  <script src="/assets/libraries/easyticker/jquery.easy-ticker.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+  <script>
+    Fancybox.bind("[data-fancybox]", {
+      // Your custom options
+    });
+  </script>
+           
+            <script type="text/javascript" nws-csp-add-nonce="true">
+                var LastUpdate = '';
+                $(".lastUpdate").text(LastUpdate);
+            </script>
+            <script nws-csp-add-nonce="true" src="/CMSSetting/ThemeSetting.js"></script>
+            <script type="text/javascript">
+                function Encrypting(Url, EncryptString) {
+                    $.get("/Home/EncryptString", { EncryptString: EncryptString }).done(function (response) {
+                        location.href = Url + response
+                    });
+                }
+            </script>
+            
+        </body>
+        </html>
